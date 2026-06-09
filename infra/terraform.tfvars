@@ -1,0 +1,9 @@
+aws_region = "us-east-1"
+glue_scripts_bucket_base = "glue-scripts"
+data_storage_bucket_base = "data-storage"
+service_storage_bucket_base = "service-storage"
+postgres_instance_class = "db.t3.micro"
+postgres_allocated_storage = 20
+postgres_db_name = "appdb"
+postgres_master_username = "postgresadmin"
+postgres_engine_version = "16.3"
